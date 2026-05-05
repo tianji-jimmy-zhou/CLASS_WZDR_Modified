@@ -1,0 +1,12 @@
+
+# Windows / metadata junk
+*:Zone.Identifier
+*Zone.Identifier*
+.DS_Store
+._*
+
+# Private keys / secrets
+id_rsa*
+*.pem
+*.key
+EOF
